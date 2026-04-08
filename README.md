@@ -1,6 +1,6 @@
-# Quantum Algorithm Benchmarking Suite
+# Quantum Algorithm Performance Analytics
 
-A comprehensive framework for benchmarking quantum algorithms (VQE, QAOA, Grover's) across multiple noise models and comparing performance with classical approaches.
+A comprehensive platform for analyzing and benchmarking quantum algorithms (VQE, QAOA, Grover's) across multiple noise models, comparing performance with classical approaches, and visualizing real-world quantum advantage.
 
 ## Project Overview
 
@@ -22,8 +22,8 @@ This project provides an end-to-end benchmarking suite to:
 ## Installation
 
 ```bash
-git clone <repo-url>
-cd quantum-benchmarking-suite
+git clone https://github.com/ankanasingha/quantum-algorithm-performance-analytics.git
+cd quantum-algorithm-performance-analytics
 pip install -r requirements.txt
 ```
 
@@ -47,17 +47,22 @@ tests/                # Unit tests
 ## Quick Start
 
 ```python
-from src.algorithms import VQE, QAOA, Grover
-from src.noise_models import NoiseProfile
-from src.benchmarks import BenchmarkRunner
+from qapa.algorithms import VQE, QAOA, Grover
+from qapa.noise_models import NoiseProfile
+from qapa.benchmarks import BenchmarkRunner
+from qapa.visualization import Dashboard
 
-# Run a benchmark
+# Run performance analytics
 runner = BenchmarkRunner()
 results = runner.run_benchmark(
     algorithms=['vqe', 'qaoa', 'grover'],
     noise_profiles=['ideal', 'depolarizing', 'amplitude_damping'],
     problem_size=5
 )
+
+# Visualize insights
+dashboard = Dashboard()
+dashboard.generate(results)
 ```
 
 ## Phases
