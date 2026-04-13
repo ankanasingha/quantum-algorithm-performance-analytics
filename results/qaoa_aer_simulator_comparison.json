@@ -1,0 +1,363 @@
+{
+  "label": "qaoa",
+  "algorithm": "qaoa",
+  "algorithm_kwargs": {
+    "num_qubits": 2,
+    "cost_hamiltonian": {
+      "type": "SparsePauliOp",
+      "num_qubits": 2,
+      "terms": [
+        [
+          "II",
+          {
+            "real": 0.5,
+            "imag": 0.0
+          }
+        ],
+        [
+          "ZZ",
+          {
+            "real": -0.5,
+            "imag": 0.0
+          }
+        ]
+      ]
+    },
+    "reps": 1
+  },
+  "run_kwargs": {
+    "optimizer_options": {
+      "maxiter": 8
+    },
+    "objective_sense": "maximize",
+    "sample_final_state": true
+  },
+  "shots": 256,
+  "repetitions": 1,
+  "noise_profile": null,
+  "backend_request": null,
+  "backend_details": {
+    "name": "aer_simulator",
+    "backend_version": "0.17.2",
+    "num_qubits": 29,
+    "is_simulator": true,
+    "family": "AerSimulator",
+    "operation_names": [
+      "break_loop",
+      "ccx",
+      "ccz",
+      "continue_loop",
+      "cp",
+      "crx",
+      "cry",
+      "crz",
+      "cswap",
+      "csx",
+      "cu",
+      "cu1",
+      "cu2",
+      "cu3",
+      "cx",
+      "cy",
+      "cz",
+      "delay",
+      "diagonal",
+      "ecr",
+      "for_loop",
+      "h",
+      "id",
+      "if_else",
+      "initialize",
+      "kraus",
+      "mcp",
+      "mcphase",
+      "mcr",
+      "mcrx",
+      "mcry",
+      "mcrz",
+      "mcswap",
+      "mcsx",
+      "mcu",
+      "mcu1",
+      "mcu2",
+      "mcu3",
+      "mcx",
+      "mcx_gray",
+      "mcy",
+      "mcz",
+      "measure",
+      "multiplexer",
+      "p",
+      "pauli",
+      "qerror_loc",
+      "quantum_channel",
+      "r",
+      "reset",
+      "roerror",
+      "rx",
+      "rxx",
+      "ry",
+      "ryy",
+      "rz",
+      "rzx",
+      "rzz",
+      "s",
+      "save_amplitudes",
+      "save_amplitudes_sq",
+      "save_clifford",
+      "save_density_matrix",
+      "save_expval",
+      "save_expval_var",
+      "save_matrix_product_state",
+      "save_probabilities",
+      "save_probabilities_dict",
+      "save_stabilizer",
+      "save_state",
+      "save_statevector",
+      "save_statevector_dict",
+      "save_superop",
+      "save_unitary",
+      "sdg",
+      "set_density_matrix",
+      "set_matrix_product_state",
+      "set_stabilizer",
+      "set_statevector",
+      "set_superop",
+      "set_unitary",
+      "store",
+      "superop",
+      "swap",
+      "switch_case",
+      "sx",
+      "sxdg",
+      "t",
+      "tdg",
+      "u",
+      "u1",
+      "u2",
+      "u3",
+      "unitary",
+      "while_loop",
+      "x",
+      "y",
+      "z"
+    ]
+  },
+  "tags": [
+    "qaoa",
+    "problem_size:2"
+  ],
+  "runs": [
+    {
+      "repetition": 1,
+      "metrics": {
+        "execution_time": 0.30625440005678684,
+        "shots": 256,
+        "backend": "aer_simulator",
+        "job_id": "a478059f-1333-4449-9fd3-ca579973621b",
+        "optimization_job_id": null,
+        "noise_model": null,
+        "circuit_depth": 5,
+        "circuit_size": 7,
+        "optimizer_method": "COBYLA",
+        "optimizer_success": false,
+        "optimizer_message": "Return from COBYLA because the objective function has been evaluated MAXFUN times.",
+        "optimizer_iterations": 0,
+        "optimizer_evaluations": 8,
+        "optimal_energy": 0.9388307291992203,
+        "optimal_objective": -0.9388307291992203,
+        "objective_sense": "maximize",
+        "reps": 1,
+        "optimization_mode": "exact_statevector",
+        "estimator_precision": null,
+        "hardware_optimization_level": 1
+      },
+      "result": {
+        "optimal_energy": 0.9388307291992203,
+        "optimal_objective": -0.9388307291992203,
+        "optimal_parameters": [
+          1.5710235785892868,
+          0.26774024088733794
+        ],
+        "gammas": [
+          1.5710235785892868
+        ],
+        "betas": [
+          0.26774024088733794
+        ],
+        "optimization_history": [
+          {
+            "evaluation": 1,
+            "parameters": [
+              0.1,
+              0.1
+            ],
+            "energy": 0.5194384818088081,
+            "objective": -0.5194384818088081
+          },
+          {
+            "evaluation": 2,
+            "parameters": [
+              1.1,
+              0.1
+            ],
+            "energy": 0.6735262464041961,
+            "objective": -0.6735262464041961
+          },
+          {
+            "evaluation": 3,
+            "parameters": [
+              1.1,
+              1.1
+            ],
+            "energy": 0.07596261394996867,
+            "objective": -0.07596261394996867
+          },
+          {
+            "evaluation": 4,
+            "parameters": [
+              1.3496923512282537,
+              -0.8683252189931369
+            ],
+            "energy": 0.6588653755568172,
+            "objective": -0.6588653755568172
+          },
+          {
+            "evaluation": 5,
+            "parameters": [
+              1.5710235785892868,
+              0.26774024088733794
+            ],
+            "energy": 0.9388307291992203,
+            "objective": -0.9388307291992203
+          },
+          {
+            "evaluation": 6,
+            "parameters": [
+              2.5320947907865916,
+              0.5440410282289645
+            ],
+            "energy": 0.7353631632673212,
+            "objective": -0.7353631632673212
+          },
+          {
+            "evaluation": 7,
+            "parameters": [
+              1.2206605021171355,
+              0.6244554138825015
+            ],
+            "energy": 0.7818992344112907,
+            "objective": -0.7818992344112907
+          },
+          {
+            "evaluation": 8,
+            "parameters": [
+              1.481844785340496,
+              0.18014947176930013
+            ],
+            "energy": 0.8286126710017157,
+            "objective": -0.8286126710017157
+          }
+        ],
+        "probabilities": {
+          "00": 0.030584635400389727,
+          "01": 0.46941536459961003,
+          "10": 0.46941536459961003,
+          "11": 0.030584635400389727
+        },
+        "counts": {
+          "01": 120,
+          "10": 118,
+          "11": 7,
+          "00": 11
+        },
+        "most_likely_bitstring": "01",
+        "optimizer_success": false,
+        "optimizer_message": "Return from COBYLA because the objective function has been evaluated MAXFUN times."
+      }
+    }
+  ],
+  "aggregate_metrics": {
+    "execution_time": {
+      "mean": 0.30625440005678684,
+      "std": 0.0,
+      "min": 0.30625440005678684,
+      "max": 0.30625440005678684
+    },
+    "shots": {
+      "mean": 256.0,
+      "std": 0.0,
+      "min": 256.0,
+      "max": 256.0
+    },
+    "backend": "aer_simulator",
+    "job_id": "a478059f-1333-4449-9fd3-ca579973621b",
+    "optimization_job_id": null,
+    "noise_model": null,
+    "circuit_depth": {
+      "mean": 5.0,
+      "std": 0.0,
+      "min": 5.0,
+      "max": 5.0
+    },
+    "circuit_size": {
+      "mean": 7.0,
+      "std": 0.0,
+      "min": 7.0,
+      "max": 7.0
+    },
+    "optimizer_method": "COBYLA",
+    "optimizer_success": {
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "optimizer_message": "Return from COBYLA because the objective function has been evaluated MAXFUN times.",
+    "optimizer_iterations": {
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "optimizer_evaluations": {
+      "mean": 8.0,
+      "std": 0.0,
+      "min": 8.0,
+      "max": 8.0
+    },
+    "optimal_energy": {
+      "mean": 0.9388307291992203,
+      "std": 0.0,
+      "min": 0.9388307291992203,
+      "max": 0.9388307291992203
+    },
+    "optimal_objective": {
+      "mean": -0.9388307291992203,
+      "std": 0.0,
+      "min": -0.9388307291992203,
+      "max": -0.9388307291992203
+    },
+    "objective_sense": "maximize",
+    "reps": {
+      "mean": 1.0,
+      "std": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "optimization_mode": "exact_statevector",
+    "estimator_precision": null,
+    "hardware_optimization_level": {
+      "mean": 1.0,
+      "std": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    }
+  },
+  "classical_baseline": {
+    "method": "exact_enumeration",
+    "objective_sense": "maximize",
+    "optimal_bitstring": "01",
+    "optimal_energy": 1.0
+  }
+}

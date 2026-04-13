@@ -1,101 +1,89 @@
-# Quantum Algorithm Performance Analytics
+# Quantum Algorithm Benchmarking Across Simulation, Noise, and IBM Hardware
 
-A comprehensive platform for analyzing and benchmarking quantum algorithms (VQE, QAOA, Grover's) across multiple noise models, comparing performance with classical approaches, and visualizing real-world quantum advantage.
+This repo compares `VQE`, `QAOA`, and `Grover` across ideal simulation, Aer noise models, and IBM Quantum runs on IBM Kingston.
 
-## Project Overview
+<p align="center">
+  <a href="notebooks/quantum_algorithm_benchmarking_study.html">Rendered Study</a> |
+  <a href="notebooks/quantum_algorithm_benchmarking_study.ipynb">Notebook</a>
+</p>
 
-This project provides an end-to-end benchmarking suite to:
-- Implement core quantum algorithms
-- Apply realistic noise models
-- Run simulations and real hardware tests
-- Compare quantum vs classical performance
-- Generate publication-ready visualizations
+![Simulator-to-hardware gap comparison](notebooks/figures/hardware_gap_comparison.png)
 
-## Features
+## Overview
 
-- **Algorithms**: VQE, QAOA, Grover's Algorithm
-- **Noise Models**: Depolarizing, Amplitude Damping, Phase Damping, Thermal Noise
-- **Platforms**: Qiskit simulators and IBM Quantum hardware
-- **Analysis**: Statistical metrics, visualization dashboard, performance comparison
-- **Documentation**: Jupyter notebooks and comprehensive examples
+- One codebase for algorithm implementation, noise modeling, benchmarking, and hardware comparison.
+- IBM hardware results are included alongside the simulator results.
+- 2-qubit comparison cases for `Grover`, `QAOA`, and `VQE`.
+- `24` passing tests.
 
-## Installation
+## Final Results
 
-```bash
-git clone https://github.com/ankanasingha/quantum-algorithm-performance-analytics.git
-cd quantum-algorithm-performance-analytics
-pip install -r requirements.txt
+| Algorithm | Simulator result | IBM hardware result | Dominant solution preserved? |
+| --- | --- | --- | --- |
+| `Grover` | success probability `1.0000` | success probability `0.9805` | Yes, `11` |
+| `QAOA` | energy `0.9388` | energy `0.6753` | Yes, `01` |
+| `VQE` | energy `-1.0201` | energy `-0.6754` | Yes, `11` |
+
+`Grover` and `QAOA` keep their dominant solution structure on hardware, while `VQE` shows the largest simulator-to-hardware gap in this comparison.
+
+## Plots
+
+<p align="center">
+  <img src="notebooks/figures/grover_success_probability.png" width="48%" alt="Grover success under Aer noise" />
+  <img src="notebooks/figures/energy_vs_classical.png" width="48%" alt="Energy alignment with classical baselines" />
+</p>
+<p align="center">
+  <img src="notebooks/figures/execution_time_comparison.png" width="48%" alt="Execution time comparison" />
+  <img src="notebooks/figures/circuit_depth_heatmap.png" width="48%" alt="Circuit depth heatmap" />
+</p>
+
+The notebook writes the current figures to [`notebooks/figures`](notebooks/figures).
+
+## Project Layout
+
+```text
+quantum_algorithm_benchmarking/
+|- algorithms/        # VQE, QAOA, Grover, shared runtime path
+|- benchmarks/        # Benchmark runner and result aggregation
+|- noise_models/      # Aer-backed noise profiles
+|- utils/             # Backend selection and IBM runtime support
+`- visualization/     # Tables, figures, and notebook presentation helpers
+results/              # Saved simulator and hardware results
+notebooks/            # Study notebook, rendered HTML, and generated figures
+scripts/              # Study export, reproducibility, and hardware run helpers
+tests/                # 24 passing tests
 ```
 
-## Project Structure
+## Files
 
-```
-src/
-├── algorithms/        # Core quantum algorithm implementations
-├── noise_models/      # Noise profile definitions
-├── benchmarks/        # Benchmarking framework
-├── visualization/     # Analysis and dashboard tools
-└── utils/             # Helper functions
-data/
-├── raw/              # Raw experimental data
-├── processed/        # Processed results
-└── results/          # Benchmark outputs
-notebooks/            # Jupyter notebooks with examples
-tests/                # Unit tests
-```
+- [`notebooks/quantum_algorithm_benchmarking_study.html`](notebooks/quantum_algorithm_benchmarking_study.html)
+- [`notebooks/quantum_algorithm_benchmarking_study.ipynb`](notebooks/quantum_algorithm_benchmarking_study.ipynb)
+- [`notebooks/figures/hardware_comparison_summary.csv`](notebooks/figures/hardware_comparison_summary.csv)
 
-## Quick Start
+## Reproducibility
 
-```python
-from qapa.algorithms import VQE, QAOA, Grover
-from qapa.noise_models import NoiseProfile
-from qapa.benchmarks import BenchmarkRunner
-from qapa.visualization import Dashboard
-
-# Run performance analytics
-runner = BenchmarkRunner()
-results = runner.run_benchmark(
-    algorithms=['vqe', 'qaoa', 'grover'],
-    noise_profiles=['ideal', 'depolarizing', 'amplitude_damping'],
-    problem_size=5
-)
-
-# Visualize insights
-dashboard = Dashboard()
-dashboard.generate(results)
+```powershell
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements-lock.txt
+python -m pytest tests
+python scripts/verify_reproducibility.py
+python scripts/export_study.py
 ```
 
-## Phases
+The simulator baseline can be rerun locally. The IBM hardware results are kept in the repo as recorded runs.
 
-1. **Phase 1**: Algorithm Implementation
-2. **Phase 2**: Noise Model Setup
-3. **Phase 3**: Simulation & Benchmarking
-4. **Phase 4**: Real Hardware Testing
-5. **Phase 5**: Analysis & Visualization
-6. **Phase 6**: Documentation & Deployment
+- `results/study_results.json` is the committed simulator baseline.
+- `python scripts/verify_reproducibility.py` reruns the simulator matrix and checks the stable outputs against that baseline.
+- `python scripts/export_study.py` re-executes the notebook and regenerates [`notebooks/quantum_algorithm_benchmarking_study.html`](notebooks/quantum_algorithm_benchmarking_study.html).
+- The IBM Kingston results in `results/` are included directly in the repo.
 
-## Requirements
+Use `requirements-lock.txt` for reproduction. `requirements.txt` is the lighter install option.
 
-- Python 3.8+
-- Qiskit 0.40+
-- Qiskit Aer (for simulators)
-- IBM Quantum (for real hardware)
-- NumPy, SciPy, Pandas
-- Matplotlib, Plotly (visualization)
+## Core Stack
 
-## Contributing
-
-Contributions are welcome! Please follow the contribution guidelines.
-
-## License
-
-MIT License
-
-## Author
-
-[Your Name]
-
-## References
-
-- Qiskit Documentation: https://qiskit.org/
-- IBM Quantum: https://quantum-computing.ibm.com/
+- `Qiskit`, `Qiskit Aer`, `Qiskit IBM Runtime`
+- `NumPy`, `SciPy`, `Pandas`
+- `Plotly`, `Matplotlib`
+- `Jupyter`
+- `Pytest`

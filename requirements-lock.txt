@@ -1,0 +1,17 @@
+qiskit==2.3.0
+qiskit-aer==0.17.2
+qiskit-ibm-runtime==0.46.1
+numpy==2.4.2
+scipy==1.17.0
+pandas==3.0.0
+matplotlib==3.10.8
+plotly==6.5.2
+ipykernel==7.2.0
+nbclient==0.10.4
+nbconvert==7.17.1
+nbformat==5.10.4
+jupyter_client==8.8.0
+jupyter_core==5.9.1
+pytest==9.0.3
+pytest-timeout==2.4.0
+kaleido==1.2.0

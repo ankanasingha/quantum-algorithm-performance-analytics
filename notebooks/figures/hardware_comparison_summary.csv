@@ -1,0 +1,4 @@
+algorithm,reference_metric,simulator_value,hardware_value,simulator_gap_to_reference,hardware_gap_to_reference,simulator_solution,hardware_solution,solution_preserved,hardware_runtime_s,hardware_job_id
+GROVER,Success probability,1.0,0.9805,0.0,0.0195,11,11,True,51.5673,d7bdefh5a5qc73dnbjhg
+QAOA,Optimal energy,0.9388,0.6753,0.0612,0.3247,01,01,True,138.5957,d7be60jklj2c73ev5eu0
+VQE,Optimal energy,-1.0201,-0.6754,0.9799,1.3246,11,11,True,222.5042,d7c27aj0g7hs73dq80n0

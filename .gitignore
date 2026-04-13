@@ -39,16 +39,21 @@ coverage.xml
 *.cover
 .hypothesis/
 .pytest_cache/
+pytest-cache-files-*/
 
 # Jupyter Notebook
 .ipynb_checkpoints/
-*.ipynb
+.ipython/
+.jupyter_data/
+.jupyter_runtime/
 
 # Environment
 venv/
 env/
 ENV/
 .venv
+.tmp/
+repro-results-*/
 
 # IDE
 .vscode/
@@ -57,17 +62,14 @@ ENV/
 *.swo
 *~
 
-# Data and results
-data/raw/*
-data/processed/*
-data/results/*
-!data/raw/.gitkeep
-!data/processed/.gitkeep
-!data/results/.gitkeep
+# Results
+results/recruiter_portfolio_results.json
+notebooks/*.pdf
 
 # Logs
 *.log
 logs/
+~$*.docx
 
 # OS
 .DS_Store

@@ -1,0 +1,196 @@
+{
+  "label": "grover",
+  "algorithm": "grover",
+  "algorithm_kwargs": {
+    "num_qubits": 2,
+    "marked_states": [
+      "11"
+    ]
+  },
+  "run_kwargs": {},
+  "shots": 1024,
+  "repetitions": 1,
+  "noise_profile": null,
+  "backend_request": {
+    "platform": "simulator",
+    "backend_name": "aer_simulator",
+    "num_qubits": null,
+    "seed": 1234,
+    "service_channel": null,
+    "service_instance": null,
+    "service_token": null,
+    "extra": {}
+  },
+  "backend_details": {
+    "name": "aer_simulator",
+    "backend_version": "0.17.2",
+    "num_qubits": 29,
+    "is_simulator": true,
+    "family": "AerSimulator",
+    "operation_names": [
+      "break_loop",
+      "ccx",
+      "ccz",
+      "continue_loop",
+      "cp",
+      "crx",
+      "cry",
+      "crz",
+      "cswap",
+      "csx",
+      "cu",
+      "cu1",
+      "cu2",
+      "cu3",
+      "cx",
+      "cy",
+      "cz",
+      "delay",
+      "diagonal",
+      "ecr",
+      "for_loop",
+      "h",
+      "id",
+      "if_else",
+      "initialize",
+      "kraus",
+      "mcp",
+      "mcphase",
+      "mcr",
+      "mcrx",
+      "mcry",
+      "mcrz",
+      "mcswap",
+      "mcsx",
+      "mcu",
+      "mcu1",
+      "mcu2",
+      "mcu3",
+      "mcx",
+      "mcx_gray",
+      "mcy",
+      "mcz",
+      "measure",
+      "multiplexer",
+      "p",
+      "pauli",
+      "qerror_loc",
+      "quantum_channel",
+      "r",
+      "reset",
+      "roerror",
+      "rx",
+      "rxx",
+      "ry",
+      "ryy",
+      "rz",
+      "rzx",
+      "rzz",
+      "s",
+      "save_amplitudes",
+      "save_amplitudes_sq",
+      "save_clifford",
+      "save_density_matrix",
+      "save_expval",
+      "save_expval_var",
+      "save_matrix_product_state",
+      "save_probabilities",
+      "save_probabilities_dict",
+      "save_stabilizer",
+      "save_state",
+      "save_statevector",
+      "save_statevector_dict",
+      "save_superop",
+      "save_unitary",
+      "sdg",
+      "set_density_matrix",
+      "set_matrix_product_state",
+      "set_stabilizer",
+      "set_statevector",
+      "set_superop",
+      "set_unitary",
+      "store",
+      "superop",
+      "swap",
+      "switch_case",
+      "sx",
+      "sxdg",
+      "t",
+      "tdg",
+      "u",
+      "u1",
+      "u2",
+      "u3",
+      "unitary",
+      "while_loop",
+      "x",
+      "y",
+      "z"
+    ]
+  },
+  "tags": [
+    "grover",
+    "problem_size:2",
+    "debug"
+  ],
+  "runs": [
+    {
+      "repetition": 1,
+      "metrics": {
+        "execution_time": 0.3069724999368191,
+        "shots": 1024,
+        "backend": "aer_simulator",
+        "job_id": "cd5c4487-cc42-4be7-92ae-d422b490f2b0",
+        "noise_model": null,
+        "circuit_depth": 6,
+        "circuit_size": 9
+      },
+      "result": {
+        "counts": {
+          "11": 1024
+        },
+        "marked_states": [
+          "11"
+        ],
+        "iterations": 1,
+        "most_likely_bitstring": "11",
+        "success_probability": 1.0
+      }
+    }
+  ],
+  "aggregate_metrics": {
+    "execution_time": {
+      "mean": 0.3069724999368191,
+      "std": 0.0,
+      "min": 0.3069724999368191,
+      "max": 0.3069724999368191
+    },
+    "shots": {
+      "mean": 1024.0,
+      "std": 0.0,
+      "min": 1024.0,
+      "max": 1024.0
+    },
+    "backend": "aer_simulator",
+    "job_id": "cd5c4487-cc42-4be7-92ae-d422b490f2b0",
+    "noise_model": null,
+    "circuit_depth": {
+      "mean": 6.0,
+      "std": 0.0,
+      "min": 6.0,
+      "max": 6.0
+    },
+    "circuit_size": {
+      "mean": 9.0,
+      "std": 0.0,
+      "min": 9.0,
+      "max": 9.0
+    }
+  },
+  "classical_baseline": {
+    "method": "classical_search",
+    "search_space_size": 4,
+    "marked_fraction": 0.25,
+    "expected_queries_uniform_random": 4.0
+  }
+}
