@@ -75,12 +75,13 @@ class Dashboard:
 
         pivot = frame.pivot(index="algorithm", columns="noise_profile", values=metric)
         with plt.style.context(self.style):
-            fig, ax = plt.subplots(figsize=(10, 5.5))
+            fig, ax = plt.subplots(figsize=(11.5, 6.2))
             pivot.plot(kind="bar", ax=ax, width=0.8)
-            ax.set_title(title or metric.replace("_", " ").title())
-            ax.set_xlabel("Algorithm")
-            ax.set_ylabel(metric.replace("_", " ").title())
-            ax.legend(title="Noise Profile", frameon=False)
+            ax.set_title(title or metric.replace("_", " ").title(), fontsize=18, pad=10)
+            ax.set_xlabel("Algorithm", fontsize=15)
+            ax.set_ylabel(metric.replace("_", " ").title(), fontsize=15)
+            ax.tick_params(axis="both", labelsize=13)
+            ax.legend(title="Noise Profile", frameon=False, fontsize=12, title_fontsize=13)
             fig.tight_layout()
 
         if output_path is not None:
@@ -103,13 +104,13 @@ class Dashboard:
 
         heatmap = frame.pivot(index="algorithm", columns="noise_profile", values=metric)
         with plt.style.context(self.style):
-            fig, ax = plt.subplots(figsize=(9, 4.8))
+            fig, ax = plt.subplots(figsize=(10.5, 5.8))
             image = ax.imshow(heatmap.values, cmap="viridis", aspect="auto")
             ax.set_xticks(range(len(heatmap.columns)))
-            ax.set_xticklabels(list(heatmap.columns), rotation=25, ha="right")
+            ax.set_xticklabels(list(heatmap.columns), rotation=25, ha="right", fontsize=13)
             ax.set_yticks(range(len(heatmap.index)))
-            ax.set_yticklabels(list(heatmap.index))
-            ax.set_title(title or metric.replace("_", " ").title())
+            ax.set_yticklabels(list(heatmap.index), fontsize=13)
+            ax.set_title(title or metric.replace("_", " ").title(), fontsize=18, pad=10)
             for row_index, row_name in enumerate(heatmap.index):
                 for column_index, column_name in enumerate(heatmap.columns):
                     value = heatmap.loc[row_name, column_name]
@@ -121,9 +122,11 @@ class Dashboard:
                             ha="center",
                             va="center",
                             color="white",
-                            fontsize=9,
+                            fontsize=11,
                         )
-            fig.colorbar(image, ax=ax, shrink=0.85, label=metric.replace("_", " ").title())
+            colorbar = fig.colorbar(image, ax=ax, shrink=0.85, label=metric.replace("_", " ").title())
+            colorbar.ax.tick_params(labelsize=12)
+            colorbar.set_label(metric.replace("_", " ").title(), fontsize=13)
             fig.tight_layout()
 
         if output_path is not None:
@@ -148,11 +151,12 @@ class Dashboard:
         labels = list(counts.keys())
         values = list(counts.values())
         with plt.style.context(self.style):
-            fig, ax = plt.subplots(figsize=(8, 4.5))
+            fig, ax = plt.subplots(figsize=(10, 5.2))
             ax.bar(labels, values, color="#1f77b4")
-            ax.set_title(f"Measurement Distribution: {case_result['label']}")
-            ax.set_xlabel("Bitstring")
-            ax.set_ylabel("Counts")
+            ax.set_title(f"Measurement Distribution: {case_result['label']}", fontsize=17, pad=10)
+            ax.set_xlabel("Bitstring", fontsize=14)
+            ax.set_ylabel("Counts", fontsize=14)
+            ax.tick_params(axis="both", labelsize=12)
             fig.tight_layout()
 
         if output_path is not None:

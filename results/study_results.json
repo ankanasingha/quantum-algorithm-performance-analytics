@@ -153,10 +153,10 @@
         {
           "repetition": 1,
           "metrics": {
-            "execution_time": 0.2753716000588611,
+            "execution_time": 1.3667480999138206,
             "shots": 512,
             "backend": "aer_simulator",
-            "job_id": "d8aad2ee-3643-4280-8093-222b040874af",
+            "job_id": "855a2d18-af17-435d-aee4-40ef0b1d55c8",
             "optimization_job_id": null,
             "noise_model": "ideal",
             "circuit_depth": 5,
@@ -765,10 +765,10 @@
         {
           "repetition": 2,
           "metrics": {
-            "execution_time": 0.18583279999438673,
+            "execution_time": 0.8932004999369383,
             "shots": 512,
             "backend": "aer_simulator",
-            "job_id": "58c63dce-406d-444f-9e0e-255e3334798e",
+            "job_id": "22c355a5-3b37-443a-b0a2-53e18d9be57b",
             "optimization_job_id": null,
             "noise_model": "ideal",
             "circuit_depth": 5,
@@ -1377,10 +1377,10 @@
       ],
       "aggregate_metrics": {
         "execution_time": {
-          "mean": 0.2306022000266239,
-          "std": 0.04476940003223717,
-          "min": 0.18583279999438673,
-          "max": 0.2753716000588611
+          "mean": 1.1299742999253795,
+          "std": 0.23677379998844117,
+          "min": 0.8932004999369383,
+          "max": 1.3667480999138206
         },
         "shots": {
           "mean": 512.0,
@@ -1390,8 +1390,8 @@
         },
         "backend": "aer_simulator",
         "job_id": [
-          "d8aad2ee-3643-4280-8093-222b040874af",
-          "58c63dce-406d-444f-9e0e-255e3334798e"
+          "855a2d18-af17-435d-aee4-40ef0b1d55c8",
+          "22c355a5-3b37-443a-b0a2-53e18d9be57b"
         ],
         "optimization_job_id": null,
         "noise_model": "ideal",
@@ -1606,10 +1606,10 @@
         {
           "repetition": 1,
           "metrics": {
-            "execution_time": 0.19259580003563315,
+            "execution_time": 1.000473599997349,
             "shots": 512,
             "backend": "aer_simulator",
-            "job_id": "5c7f4cbb-ad17-4677-b720-6f8e4d20f7c6",
+            "job_id": "7040a708-aeee-4f39-b461-1b6e915f9848",
             "optimization_job_id": null,
             "noise_model": "depolarizing",
             "circuit_depth": 5,
@@ -2220,10 +2220,10 @@
         {
           "repetition": 2,
           "metrics": {
-            "execution_time": 0.18880030000582337,
+            "execution_time": 0.9150649999501184,
             "shots": 512,
             "backend": "aer_simulator",
-            "job_id": "ce65dc23-4909-4c17-9b66-b5e3f4996dc2",
+            "job_id": "e54219bb-7bda-4115-9f7b-f3d16733244b",
             "optimization_job_id": null,
             "noise_model": "depolarizing",
             "circuit_depth": 5,
@@ -2834,10 +2834,10 @@
       ],
       "aggregate_metrics": {
         "execution_time": {
-          "mean": 0.19069805002072826,
-          "std": 0.0018977500149048865,
-          "min": 0.18880030000582337,
-          "max": 0.19259580003563315
+          "mean": 0.9577692999737337,
+          "std": 0.04270430002361536,
+          "min": 0.9150649999501184,
+          "max": 1.000473599997349
         },
         "shots": {
           "mean": 512.0,
@@ -2847,8 +2847,8 @@
         },
         "backend": "aer_simulator",
         "job_id": [
-          "5c7f4cbb-ad17-4677-b720-6f8e4d20f7c6",
-          "ce65dc23-4909-4c17-9b66-b5e3f4996dc2"
+          "7040a708-aeee-4f39-b461-1b6e915f9848",
+          "e54219bb-7bda-4115-9f7b-f3d16733244b"
         ],
         "optimization_job_id": null,
         "noise_model": "depolarizing",
@@ -3063,10 +3063,10 @@
         {
           "repetition": 1,
           "metrics": {
-            "execution_time": 0.19001240003854036,
+            "execution_time": 0.8568342999788001,
             "shots": 512,
             "backend": "aer_simulator",
-            "job_id": "48d4a970-698e-4c33-8ecf-4d0307117b7e",
+            "job_id": "6a952530-da92-4707-8bed-518a2ea186b5",
             "optimization_job_id": null,
             "noise_model": "amplitude_damping",
             "circuit_depth": 5,
@@ -3676,10 +3676,10 @@
         {
           "repetition": 2,
           "metrics": {
-            "execution_time": 0.1993765999795869,
+            "execution_time": 0.9671012000180781,
             "shots": 512,
             "backend": "aer_simulator",
-            "job_id": "8f96199d-fa94-484e-a77a-2ed31a876095",
+            "job_id": "d98ba5e6-51f3-4e66-b3a3-f01e47b241ae",
             "optimization_job_id": null,
             "noise_model": "amplitude_damping",
             "circuit_depth": 5,
@@ -4289,10 +4289,10 @@
       ],
       "aggregate_metrics": {
         "execution_time": {
-          "mean": 0.19469450000906363,
-          "std": 0.004682099970523268,
-          "min": 0.19001240003854036,
-          "max": 0.1993765999795869
+          "mean": 0.9119677499984391,
+          "std": 0.055133450019638985,
+          "min": 0.8568342999788001,
+          "max": 0.9671012000180781
         },
         "shots": {
           "mean": 512.0,
@@ -4302,8 +4302,8 @@
         },
         "backend": "aer_simulator",
         "job_id": [
-          "48d4a970-698e-4c33-8ecf-4d0307117b7e",
-          "8f96199d-fa94-484e-a77a-2ed31a876095"
+          "6a952530-da92-4707-8bed-518a2ea186b5",
+          "d98ba5e6-51f3-4e66-b3a3-f01e47b241ae"
         ],
         "optimization_job_id": null,
         "noise_model": "amplitude_damping",
@@ -4518,10 +4518,10 @@
         {
           "repetition": 1,
           "metrics": {
-            "execution_time": 0.1885247000027448,
+            "execution_time": 0.8417218999238685,
             "shots": 512,
             "backend": "aer_simulator",
-            "job_id": "575a7768-a711-42aa-9297-aa6024754ed9",
+            "job_id": "45cf39af-ff76-48f3-943c-b31a2ded7962",
             "optimization_job_id": null,
             "noise_model": "phase_damping",
             "circuit_depth": 5,
@@ -5131,10 +5131,10 @@
         {
           "repetition": 2,
           "metrics": {
-            "execution_time": 0.18879319995176047,
+            "execution_time": 0.9025263000512496,
             "shots": 512,
             "backend": "aer_simulator",
-            "job_id": "fde8537e-95ed-4d1b-81b5-373b255368aa",
+            "job_id": "167a81a0-1780-4593-b03b-c4d66396addc",
             "optimization_job_id": null,
             "noise_model": "phase_damping",
             "circuit_depth": 5,
@@ -5744,10 +5744,10 @@
       ],
       "aggregate_metrics": {
         "execution_time": {
-          "mean": 0.18865894997725263,
-          "std": 0.0001342499745078385,
-          "min": 0.1885247000027448,
-          "max": 0.18879319995176047
+          "mean": 0.872124099987559,
+          "std": 0.030402200063690543,
+          "min": 0.8417218999238685,
+          "max": 0.9025263000512496
         },
         "shots": {
           "mean": 512.0,
@@ -5757,8 +5757,8 @@
         },
         "backend": "aer_simulator",
         "job_id": [
-          "575a7768-a711-42aa-9297-aa6024754ed9",
-          "fde8537e-95ed-4d1b-81b5-373b255368aa"
+          "45cf39af-ff76-48f3-943c-b31a2ded7962",
+          "167a81a0-1780-4593-b03b-c4d66396addc"
         ],
         "optimization_job_id": null,
         "noise_model": "phase_damping",
@@ -5974,10 +5974,10 @@
         {
           "repetition": 1,
           "metrics": {
-            "execution_time": 0.16776540002319962,
+            "execution_time": 0.8073520000325516,
             "shots": 512,
             "backend": "aer_simulator",
-            "job_id": "fa665af8-a75b-4bdb-8b01-abea532f9874",
+            "job_id": "0c91f879-4314-4e9e-b885-0f069c45cb1b",
             "optimization_job_id": null,
             "noise_model": "ideal",
             "circuit_depth": 5,
@@ -6244,10 +6244,10 @@
         {
           "repetition": 2,
           "metrics": {
-            "execution_time": 0.1716524000512436,
+            "execution_time": 0.7522822000319138,
             "shots": 512,
             "backend": "aer_simulator",
-            "job_id": "1ef5b975-4888-48a8-87d1-e377c71f5623",
+            "job_id": "720ed727-7d68-4943-acac-453ab00b425c",
             "optimization_job_id": null,
             "noise_model": "ideal",
             "circuit_depth": 5,
@@ -6514,10 +6514,10 @@
       ],
       "aggregate_metrics": {
         "execution_time": {
-          "mean": 0.1697089000372216,
-          "std": 0.0019435000140219927,
-          "min": 0.16776540002319962,
-          "max": 0.1716524000512436
+          "mean": 0.7798171000322327,
+          "std": 0.027534900000318885,
+          "min": 0.7522822000319138,
+          "max": 0.8073520000325516
         },
         "shots": {
           "mean": 512.0,
@@ -6527,8 +6527,8 @@
         },
         "backend": "aer_simulator",
         "job_id": [
-          "fa665af8-a75b-4bdb-8b01-abea532f9874",
-          "1ef5b975-4888-48a8-87d1-e377c71f5623"
+          "0c91f879-4314-4e9e-b885-0f069c45cb1b",
+          "720ed727-7d68-4943-acac-453ab00b425c"
         ],
         "optimization_job_id": null,
         "noise_model": "ideal",
@@ -6752,10 +6752,10 @@
         {
           "repetition": 1,
           "metrics": {
-            "execution_time": 0.16893020004499704,
+            "execution_time": 0.7832676999969408,
             "shots": 512,
             "backend": "aer_simulator",
-            "job_id": "6c44d882-33a9-42c2-a829-fc0acce9d3fc",
+            "job_id": "5a368b2a-95cc-4731-8d37-fd35b0f9c611",
             "optimization_job_id": null,
             "noise_model": "depolarizing",
             "circuit_depth": 5,
@@ -7024,10 +7024,10 @@
         {
           "repetition": 2,
           "metrics": {
-            "execution_time": 0.18432230001781136,
+            "execution_time": 0.9175472999922931,
             "shots": 512,
             "backend": "aer_simulator",
-            "job_id": "4b74c663-9091-453d-92e3-2ad6812eb550",
+            "job_id": "69d93eae-9cfa-486a-9edc-0ae2f149e416",
             "optimization_job_id": null,
             "noise_model": "depolarizing",
             "circuit_depth": 5,
@@ -7296,10 +7296,10 @@
       ],
       "aggregate_metrics": {
         "execution_time": {
-          "mean": 0.1766262500314042,
-          "std": 0.007696049986407161,
-          "min": 0.16893020004499704,
-          "max": 0.18432230001781136
+          "mean": 0.850407499994617,
+          "std": 0.06713979999767616,
+          "min": 0.7832676999969408,
+          "max": 0.9175472999922931
         },
         "shots": {
           "mean": 512.0,
@@ -7309,8 +7309,8 @@
         },
         "backend": "aer_simulator",
         "job_id": [
-          "6c44d882-33a9-42c2-a829-fc0acce9d3fc",
-          "4b74c663-9091-453d-92e3-2ad6812eb550"
+          "5a368b2a-95cc-4731-8d37-fd35b0f9c611",
+          "69d93eae-9cfa-486a-9edc-0ae2f149e416"
         ],
         "optimization_job_id": null,
         "noise_model": "depolarizing",
@@ -7534,10 +7534,10 @@
         {
           "repetition": 1,
           "metrics": {
-            "execution_time": 0.16248659999109805,
+            "execution_time": 0.6599576999433339,
             "shots": 512,
             "backend": "aer_simulator",
-            "job_id": "0f00686c-27e9-4735-b146-8c7c9a008875",
+            "job_id": "1b603ccc-5d4a-4d9c-bad7-f071a3118338",
             "optimization_job_id": null,
             "noise_model": "amplitude_damping",
             "circuit_depth": 5,
@@ -7806,10 +7806,10 @@
         {
           "repetition": 2,
           "metrics": {
-            "execution_time": 0.1748475000495091,
+            "execution_time": 0.7517167999176309,
             "shots": 512,
             "backend": "aer_simulator",
-            "job_id": "03f3f30a-8710-4b15-9d55-22de1e093ec7",
+            "job_id": "b2f24e93-1dee-4c3d-a547-94004a15e050",
             "optimization_job_id": null,
             "noise_model": "amplitude_damping",
             "circuit_depth": 5,
@@ -8078,10 +8078,10 @@
       ],
       "aggregate_metrics": {
         "execution_time": {
-          "mean": 0.16866705002030358,
-          "std": 0.006180450029205531,
-          "min": 0.16248659999109805,
-          "max": 0.1748475000495091
+          "mean": 0.7058372499304824,
+          "std": 0.045879549987148494,
+          "min": 0.6599576999433339,
+          "max": 0.7517167999176309
         },
         "shots": {
           "mean": 512.0,
@@ -8091,8 +8091,8 @@
         },
         "backend": "aer_simulator",
         "job_id": [
-          "0f00686c-27e9-4735-b146-8c7c9a008875",
-          "03f3f30a-8710-4b15-9d55-22de1e093ec7"
+          "1b603ccc-5d4a-4d9c-bad7-f071a3118338",
+          "b2f24e93-1dee-4c3d-a547-94004a15e050"
         ],
         "optimization_job_id": null,
         "noise_model": "amplitude_damping",
@@ -8316,10 +8316,10 @@
         {
           "repetition": 1,
           "metrics": {
-            "execution_time": 0.17461039999034256,
+            "execution_time": 0.4540535999694839,
             "shots": 512,
             "backend": "aer_simulator",
-            "job_id": "bf7d408e-d921-4ea5-b6b9-95075588017b",
+            "job_id": "34843a20-5a8f-4bc8-a877-9a2b58833b1c",
             "optimization_job_id": null,
             "noise_model": "phase_damping",
             "circuit_depth": 5,
@@ -8588,10 +8588,10 @@
         {
           "repetition": 2,
           "metrics": {
-            "execution_time": 0.1690037000225857,
+            "execution_time": 0.27628470002673566,
             "shots": 512,
             "backend": "aer_simulator",
-            "job_id": "afe7ed98-c35c-476c-8bb6-cce24a80631a",
+            "job_id": "f360fb5f-32a0-4ce1-9cc8-1da3e84d7cfb",
             "optimization_job_id": null,
             "noise_model": "phase_damping",
             "circuit_depth": 5,
@@ -8860,10 +8860,10 @@
       ],
       "aggregate_metrics": {
         "execution_time": {
-          "mean": 0.17180705000646412,
-          "std": 0.0028033499838784337,
-          "min": 0.1690037000225857,
-          "max": 0.17461039999034256
+          "mean": 0.3651691499981098,
+          "std": 0.08888444997137412,
+          "min": 0.27628470002673566,
+          "max": 0.4540535999694839
         },
         "shots": {
           "mean": 512.0,
@@ -8873,8 +8873,8 @@
         },
         "backend": "aer_simulator",
         "job_id": [
-          "bf7d408e-d921-4ea5-b6b9-95075588017b",
-          "afe7ed98-c35c-476c-8bb6-cce24a80631a"
+          "34843a20-5a8f-4bc8-a877-9a2b58833b1c",
+          "f360fb5f-32a0-4ce1-9cc8-1da3e84d7cfb"
         ],
         "optimization_job_id": null,
         "noise_model": "phase_damping",
@@ -9075,10 +9075,10 @@
         {
           "repetition": 1,
           "metrics": {
-            "execution_time": 0.12415019993204623,
+            "execution_time": 0.20735809998586774,
             "shots": 512,
             "backend": "aer_simulator",
-            "job_id": "9a0b2d5f-61aa-44a5-ba1d-205ce5de31dc",
+            "job_id": "e5785686-a31b-4848-88eb-6d64ba6cbfe9",
             "noise_model": "ideal",
             "circuit_depth": 6,
             "circuit_size": 9
@@ -9098,10 +9098,10 @@
         {
           "repetition": 2,
           "metrics": {
-            "execution_time": 0.12462889996822923,
+            "execution_time": 0.18561569997109473,
             "shots": 512,
             "backend": "aer_simulator",
-            "job_id": "bf5f6d77-ed0b-4f83-b892-db4b59d6f418",
+            "job_id": "387a4fd9-7dfd-4390-843b-104bd552d3ea",
             "noise_model": "ideal",
             "circuit_depth": 6,
             "circuit_size": 9
@@ -9121,10 +9121,10 @@
       ],
       "aggregate_metrics": {
         "execution_time": {
-          "mean": 0.12438954995013773,
-          "std": 0.0002393500180914998,
-          "min": 0.12415019993204623,
-          "max": 0.12462889996822923
+          "mean": 0.19648689997848123,
+          "std": 0.010871200007386506,
+          "min": 0.18561569997109473,
+          "max": 0.20735809998586774
         },
         "shots": {
           "mean": 512.0,
@@ -9134,8 +9134,8 @@
         },
         "backend": "aer_simulator",
         "job_id": [
-          "9a0b2d5f-61aa-44a5-ba1d-205ce5de31dc",
-          "bf5f6d77-ed0b-4f83-b892-db4b59d6f418"
+          "e5785686-a31b-4848-88eb-6d64ba6cbfe9",
+          "387a4fd9-7dfd-4390-843b-104bd552d3ea"
         ],
         "noise_model": "ideal",
         "circuit_depth": {
@@ -9288,10 +9288,10 @@
         {
           "repetition": 1,
           "metrics": {
-            "execution_time": 0.1227924000704661,
+            "execution_time": 0.15793520002625883,
             "shots": 512,
             "backend": "aer_simulator",
-            "job_id": "8b4010d2-9f30-46b5-8792-4e22ca43c380",
+            "job_id": "bb870412-ea61-4d9f-aeb7-9fe7a3bac243",
             "noise_model": "depolarizing",
             "circuit_depth": 6,
             "circuit_size": 9
@@ -9314,10 +9314,10 @@
         {
           "repetition": 2,
           "metrics": {
-            "execution_time": 0.12355820008087903,
+            "execution_time": 0.16976730001624674,
             "shots": 512,
             "backend": "aer_simulator",
-            "job_id": "623df45d-3ac9-4b69-9bdf-38b50d0edbfb",
+            "job_id": "36f3a0ab-af7b-400d-9813-cfc4afdbc5c3",
             "noise_model": "depolarizing",
             "circuit_depth": 6,
             "circuit_size": 9
@@ -9340,10 +9340,10 @@
       ],
       "aggregate_metrics": {
         "execution_time": {
-          "mean": 0.12317530007567257,
-          "std": 0.0003829000052064657,
-          "min": 0.1227924000704661,
-          "max": 0.12355820008087903
+          "mean": 0.16385125002125278,
+          "std": 0.005916049994993955,
+          "min": 0.15793520002625883,
+          "max": 0.16976730001624674
         },
         "shots": {
           "mean": 512.0,
@@ -9353,8 +9353,8 @@
         },
         "backend": "aer_simulator",
         "job_id": [
-          "8b4010d2-9f30-46b5-8792-4e22ca43c380",
-          "623df45d-3ac9-4b69-9bdf-38b50d0edbfb"
+          "bb870412-ea61-4d9f-aeb7-9fe7a3bac243",
+          "36f3a0ab-af7b-400d-9813-cfc4afdbc5c3"
         ],
         "noise_model": "depolarizing",
         "circuit_depth": {
@@ -9507,10 +9507,10 @@
         {
           "repetition": 1,
           "metrics": {
-            "execution_time": 0.12112409994006157,
+            "execution_time": 0.1308143000351265,
             "shots": 512,
             "backend": "aer_simulator",
-            "job_id": "ff57b9f1-838f-4a85-8b31-f5c3fdd34851",
+            "job_id": "a0717539-f977-40d8-818b-f514e50ff94c",
             "noise_model": "amplitude_damping",
             "circuit_depth": 6,
             "circuit_size": 9
@@ -9533,10 +9533,10 @@
         {
           "repetition": 2,
           "metrics": {
-            "execution_time": 0.12207159993704408,
+            "execution_time": 0.13838049990590662,
             "shots": 512,
             "backend": "aer_simulator",
-            "job_id": "b700f256-1020-40b1-b824-adcdc431ca6e",
+            "job_id": "b2201762-6a3d-4cef-851f-7006c84113d1",
             "noise_model": "amplitude_damping",
             "circuit_depth": 6,
             "circuit_size": 9
@@ -9559,10 +9559,10 @@
       ],
       "aggregate_metrics": {
         "execution_time": {
-          "mean": 0.12159784993855283,
-          "std": 0.00047374999849125743,
-          "min": 0.12112409994006157,
-          "max": 0.12207159993704408
+          "mean": 0.13459739997051656,
+          "std": 0.003783099935390055,
+          "min": 0.1308143000351265,
+          "max": 0.13838049990590662
         },
         "shots": {
           "mean": 512.0,
@@ -9572,8 +9572,8 @@
         },
         "backend": "aer_simulator",
         "job_id": [
-          "ff57b9f1-838f-4a85-8b31-f5c3fdd34851",
-          "b700f256-1020-40b1-b824-adcdc431ca6e"
+          "a0717539-f977-40d8-818b-f514e50ff94c",
+          "b2201762-6a3d-4cef-851f-7006c84113d1"
         ],
         "noise_model": "amplitude_damping",
         "circuit_depth": {
@@ -9726,10 +9726,10 @@
         {
           "repetition": 1,
           "metrics": {
-            "execution_time": 0.1238716000225395,
+            "execution_time": 0.16680819995235652,
             "shots": 512,
             "backend": "aer_simulator",
-            "job_id": "b91dd9d4-777c-4af4-a1d2-ff7a62f5181c",
+            "job_id": "1f1ef624-061c-47cb-b78d-5cd1b7ca22a5",
             "noise_model": "phase_damping",
             "circuit_depth": 6,
             "circuit_size": 9
@@ -9751,10 +9751,10 @@
         {
           "repetition": 2,
           "metrics": {
-            "execution_time": 0.12196749995928258,
+            "execution_time": 0.17146069998852909,
             "shots": 512,
             "backend": "aer_simulator",
-            "job_id": "007bc1de-fb35-4b60-ae49-14da0f9eb5aa",
+            "job_id": "4011501b-d003-4a58-a762-b4e8dbd1e952",
             "noise_model": "phase_damping",
             "circuit_depth": 6,
             "circuit_size": 9
@@ -9776,10 +9776,10 @@
       ],
       "aggregate_metrics": {
         "execution_time": {
-          "mean": 0.12291954999091104,
-          "std": 0.0009520500316284597,
-          "min": 0.12196749995928258,
-          "max": 0.1238716000225395
+          "mean": 0.1691344499704428,
+          "std": 0.0023262500180862844,
+          "min": 0.16680819995235652,
+          "max": 0.17146069998852909
         },
         "shots": {
           "mean": 512.0,
@@ -9789,8 +9789,8 @@
         },
         "backend": "aer_simulator",
         "job_id": [
-          "b91dd9d4-777c-4af4-a1d2-ff7a62f5181c",
-          "007bc1de-fb35-4b60-ae49-14da0f9eb5aa"
+          "1f1ef624-061c-47cb-b78d-5cd1b7ca22a5",
+          "4011501b-d003-4a58-a762-b4e8dbd1e952"
         ],
         "noise_model": "phase_damping",
         "circuit_depth": {

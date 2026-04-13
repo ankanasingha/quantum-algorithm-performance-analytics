@@ -576,7 +576,8 @@ class PortfolioReport:
             color_discrete_map={"Simulator gap": "#0b7285", "Hardware gap": "#d9480f"},
             text_auto=".3f",
         )
-        return self._polish_figure(fig, height=480)
+        fig.update_yaxes(rangemode="tozero")
+        return self._polish_figure(fig, height=430, bottom_margin=48)
 
     @staticmethod
     def save_plotly_figure(figure, path: str | Path) -> Path:
@@ -628,16 +629,31 @@ class PortfolioReport:
         *,
         height: int = 480,
         right_margin: int = 70,
+        bottom_margin: int = 48,
         legend_horizontal: bool = True,
     ):
         """Apply layout defaults that render cleanly in notebooks, HTML, and PDF."""
         fig.update_layout(
             height=height,
-            margin=dict(l=90, r=right_margin, t=90, b=85),
+            margin=dict(l=90, r=right_margin, t=90, b=bottom_margin),
             title=dict(x=0.02),
+            uniformtext_minsize=14,
+            uniformtext_mode="show",
+            legend=dict(
+                font=dict(size=15),
+                title=dict(font=dict(size=15)),
+            ),
         )
-        fig.update_xaxes(automargin=True)
-        fig.update_yaxes(automargin=True)
+        fig.update_xaxes(
+            automargin=True,
+            tickfont=dict(size=15),
+            title_font=dict(size=18),
+        )
+        fig.update_yaxes(
+            automargin=True,
+            tickfont=dict(size=15),
+            title_font=dict(size=18),
+        )
         if legend_horizontal and fig.layout.showlegend is not False:
             fig.update_layout(
                 legend=dict(
@@ -650,6 +666,7 @@ class PortfolioReport:
                 )
             )
         fig.update_traces(cliponaxis=False, selector=dict(type="bar"))
+        fig.update_traces(textfont_size=15, selector=dict(type="bar"))
         return fig
 
     @staticmethod
@@ -658,13 +675,31 @@ class PortfolioReport:
             return
         pio.templates["quantum_algorithm_benchmarking"] = go.layout.Template(
             layout=go.Layout(
-                font=dict(family="Segoe UI, Helvetica, Arial, sans-serif", color="#12263a"),
+                font=dict(
+                    family="Segoe UI, Helvetica, Arial, sans-serif",
+                    color="#12263a",
+                    size=16,
+                ),
                 paper_bgcolor="#f8fbff",
                 plot_bgcolor="#f8fbff",
                 colorway=PORTFOLIO_COLORS,
-                title=dict(font=dict(size=24, color="#0b1f33")),
-                xaxis=dict(showgrid=True, gridcolor="rgba(12, 31, 51, 0.08)", zeroline=False, automargin=True),
-                yaxis=dict(showgrid=True, gridcolor="rgba(12, 31, 51, 0.08)", zeroline=False, automargin=True),
+                title=dict(font=dict(size=30, color="#0b1f33")),
+                xaxis=dict(
+                    showgrid=True,
+                    gridcolor="rgba(12, 31, 51, 0.08)",
+                    zeroline=False,
+                    automargin=True,
+                    tickfont=dict(size=15),
+                    title=dict(font=dict(size=18)),
+                ),
+                yaxis=dict(
+                    showgrid=True,
+                    gridcolor="rgba(12, 31, 51, 0.08)",
+                    zeroline=False,
+                    automargin=True,
+                    tickfont=dict(size=15),
+                    title=dict(font=dict(size=18)),
+                ),
                 legend=dict(
                     bgcolor="rgba(255,255,255,0.8)",
                     borderwidth=0,
@@ -673,8 +708,9 @@ class PortfolioReport:
                     y=1.02,
                     xanchor="left",
                     x=0.0,
+                    font=dict(size=15),
                 ),
-                margin=dict(l=90, r=70, t=90, b=85),
+                margin=dict(l=90, r=70, t=90, b=48),
             )
         )
         pio.templates.default = "quantum_algorithm_benchmarking"
