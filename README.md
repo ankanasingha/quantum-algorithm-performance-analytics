@@ -1,6 +1,6 @@
 # Quantum Algorithm Benchmarking Across Simulation, Noise, and IBM Hardware
 
-This repo compares `VQE`, `QAOA`, and `Grover` across ideal simulation, Aer noise models, and IBM Quantum runs on IBM Kingston.
+This study compares `VQE`, `QAOA`, and `Grover` across ideal simulation, Aer noise models, and IBM Quantum hardware runs on `IBM Kingston`.
 
 <p align="center">
   <a href="notebooks/quantum_algorithm_benchmarking_study.html">Rendered Study</a> |
@@ -9,24 +9,50 @@ This repo compares `VQE`, `QAOA`, and `Grover` across ideal simulation, Aer nois
 
 ![Simulator-to-hardware gap comparison](notebooks/figures/hardware_gap_comparison.png)
 
-## Overview
+## What Is Measured
 
-- One codebase for algorithm implementation, noise modeling, benchmarking, and hardware comparison.
-- IBM hardware results are included alongside the simulator results.
-- 2-qubit comparison cases for `Grover`, `QAOA`, and `VQE`.
-- `24` passing tests.
+- Same 2-qubit problem scale across `Grover`, `QAOA`, and `VQE`.
+- Simulator baseline, Aer noise sweeps, and IBM hardware runs are compared in one pipeline.
+- Primary outcomes are objective quality, success probability, dominant bitstring stability, and runtime.
+- Test status: `24` passing tests.
 
-## Final Results
+## Quantum Circuits Used
 
-| Algorithm | Simulator result | IBM hardware result | Dominant solution preserved? |
+![Representative circuits](notebooks/figures/representative_circuits_2q.png)
+
+The study uses representative 2-qubit circuits for each algorithm family:
+- `VQE`: hardware-efficient ansatz with variational layers.
+- `QAOA`: alternating cost and mixer layers for MaxCut-style structure.
+- `Grover`: oracle plus diffusion amplification for a marked state.
+
+## Hardware Execution (IBM Kingston)
+
+- Backend: `IBM Kingston`
+- Runtime stack: `qiskit==2.3.0`, `qiskit-aer==0.17.2`, `qiskit-ibm-runtime==0.46.1`
+- Hardware job IDs:
+  `Grover: d7bdefh5a5qc73dnbjhg`, `QAOA: d7be60jklj2c73ev5eu0`, `VQE: d7c27aj0g7hs73dq80n0`
+
+<p align="center">
+  <img src="notebooks/figures/hardware_runtime_ibm_kingston.png" width="48%" alt="IBM Kingston hardware runtime by algorithm" />
+  <img src="notebooks/figures/hardware_gap_comparison.png" width="48%" alt="Simulator-to-hardware gap by algorithm" />
+</p>
+
+## Results
+
+| Algorithm | Simulator result | IBM Kingston result | Dominant solution preserved? |
 | --- | --- | --- | --- |
 | `Grover` | success probability `1.0000` | success probability `0.9805` | Yes, `11` |
 | `QAOA` | energy `0.9388` | energy `0.6753` | Yes, `01` |
 | `VQE` | energy `-1.0201` | energy `-0.6754` | Yes, `11` |
 
-`Grover` and `QAOA` keep their dominant solution structure on hardware, while `VQE` shows the largest simulator-to-hardware gap in this comparison.
+## Research Conclusions
 
-## Plots
+- `Grover` transfers most cleanly from simulator to hardware in this 2-qubit setting.
+- `QAOA` keeps the correct dominant state on hardware, but objective quality degrades.
+- `VQE` shows the largest sensitivity to hardware effects among the three algorithms.
+- Noise-sweep behavior and IBM hardware behavior are directionally consistent: shallower structure is more robust than iterative variational optimization.
+
+## Additional Figures
 
 <p align="center">
   <img src="notebooks/figures/grover_success_probability.png" width="48%" alt="Grover success under Aer noise" />
@@ -36,29 +62,6 @@ This repo compares `VQE`, `QAOA`, and `Grover` across ideal simulation, Aer nois
   <img src="notebooks/figures/execution_time_comparison.png" width="48%" alt="Execution time comparison" />
   <img src="notebooks/figures/circuit_depth_heatmap.png" width="48%" alt="Circuit depth heatmap" />
 </p>
-
-The notebook writes the current figures to [`notebooks/figures`](notebooks/figures).
-
-## Project Layout
-
-```text
-quantum_algorithm_benchmarking/
-|- algorithms/        # VQE, QAOA, Grover, shared runtime path
-|- benchmarks/        # Benchmark runner and result aggregation
-|- noise_models/      # Aer-backed noise profiles
-|- utils/             # Backend selection and IBM runtime support
-`- visualization/     # Tables, figures, and notebook presentation helpers
-results/              # Saved simulator and hardware results
-notebooks/            # Study notebook, rendered HTML, and generated figures
-scripts/              # Study export, reproducibility, and hardware run helpers
-tests/                # 24 passing tests
-```
-
-## Files
-
-- [`notebooks/quantum_algorithm_benchmarking_study.html`](notebooks/quantum_algorithm_benchmarking_study.html)
-- [`notebooks/quantum_algorithm_benchmarking_study.ipynb`](notebooks/quantum_algorithm_benchmarking_study.ipynb)
-- [`notebooks/figures/hardware_comparison_summary.csv`](notebooks/figures/hardware_comparison_summary.csv)
 
 ## Reproducibility
 
@@ -71,7 +74,7 @@ python scripts/verify_reproducibility.py
 python scripts/export_study.py
 ```
 
-The simulator baseline can be rerun locally. The IBM hardware results are kept in the repo as recorded runs.
+The simulator baseline can be rerun locally. IBM hardware results are kept as recorded runs.
 
 - `results/study_results.json` is the committed simulator baseline.
 - `python scripts/verify_reproducibility.py` reruns the simulator matrix and checks the stable outputs against that baseline.
@@ -79,11 +82,3 @@ The simulator baseline can be rerun locally. The IBM hardware results are kept i
 - The IBM Kingston results in `results/` are included directly in the repo.
 
 Use `requirements-lock.txt` for reproduction. `requirements.txt` is the lighter install option.
-
-## Core Stack
-
-- `Qiskit`, `Qiskit Aer`, `Qiskit IBM Runtime`
-- `NumPy`, `SciPy`, `Pandas`
-- `Plotly`, `Matplotlib`
-- `Jupyter`
-- `Pytest`
